@@ -1,11 +1,11 @@
-## SSG.COM 클론 코딩 Wiki
+## 📍 SSG.COM 클론 코딩 Wiki
 
 > SSG.COM 신세계몰 클론 코딩 프로젝트의 개발 산출물을 정리해둔 곳입니다.
 - 산출물의 원본은 저희의 Notion과 Jira, Google Sheet에 있습니다.
 
 &nbsp;
 
-## 개발 산출물
+## 📍 개발 산출물
 ### 요구사항 정의서
 - [요구사항 정의서.pdf](https://github.com/Im-hass/SSG_SSAG_FE/files/10063691/2_.pdf)
 
